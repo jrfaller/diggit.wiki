@@ -21,7 +21,7 @@ Since we do not currently have enough manpower to maintain multiple stable relea
 * Development takes place on the `develop` branch.
 * New features are developed in dedicated branches. These branches are then pull-requested into `develop` and peer-reviewed before integration.
 
-# Coding policies
+# Coding policy
 
 Diggit policies can be checked using the command `rake`. In fact we even recommend to put this command in a pre-commit hook.
 
