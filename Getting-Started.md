@@ -39,7 +39,7 @@ dgit sources
 ```
 We will now retrieve the repositories via the command
 ```
-dgit clone
+dgit clones perform
 ```
 After the execution of this command, a `https_github_com_jrfaller_diggit_git` folder will be present in `sources`.
 
